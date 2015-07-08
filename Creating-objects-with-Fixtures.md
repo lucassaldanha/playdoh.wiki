@@ -51,7 +51,7 @@ aUser:
   age: 123
 ```
 
-### Object with inheritance
+### Nested objects
 **Parent Class**
 
 ```java
