@@ -2,7 +2,7 @@
 
 ## Usage
 
-When creating objects based on figure files Playdoh will look for a **.yml** file with the name of its the class (in snake_case). For example, to create an instance of a **MailData** object you must have a **mail_data.yml** on your class-path. A fixture file must be a [valid yaml file](http://yaml.org/spec/).
+When creating objects based on fixture files Playdoh will look for a **.yml** file with the name of its the class (in snake_case). For example, to create an instance of a **MailData** object you must have a **mail_data.yml** on your class-path. A fixture file must be a [valid yaml file](http://yaml.org/spec/).
 
 Within the fixture file you could place more than one definition of data for different instances of the correspondent object. You specify which one of the data should be use in the **Playdoh.build** method. For example:
 
