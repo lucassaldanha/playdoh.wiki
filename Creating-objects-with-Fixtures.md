@@ -1,5 +1,3 @@
-# Creating objects with Fixtures
-
 ## Usage
 
 When creating objects based on fixture files Playdoh will look for a **.yml** file with the name of its the class (in snake_case). For example, to create an instance of a **MailData** object you must have a **mail_data.yml** on your class-path. A fixture file must be a [valid yaml file](http://yaml.org/spec/).
