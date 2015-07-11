@@ -1,4 +1,4 @@
-# Usage
+## Usage
 Sometimes when you are writing some you need to instance model objects to use in your tests. But isn't always you need objects with specific data. Maybe you just need an object with not-null fields, or in your test you just care about one of some of the object's properties.
 
 To create a new instance of a class just call `Playdoh.build` method, passing as argument the class you want to instantiate.
